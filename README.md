@@ -26,5 +26,6 @@ A multi-functional C# console calculator built around a nested menu structure (`
 ## How to Run
 
 1. Clone the repository:
-   ```bash
-   git clone [https://github.com/Ayham-AbuSaymeh/scientific-calculator-csharp.git](https://github.com/Ayham-AbuSaymeh/scientific-calculator-csharp.git)
+```bash
+   git clone https://github.com/Ayham-AbuSaymeh/scientific-calculator-csharp.git
+   ```
